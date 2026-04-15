@@ -1,5 +1,6 @@
 import { Test, TestingModule } from '@nestjs/testing';
 import { CommentController } from './comment.controller';
+import { beforeEach, describe, it } from 'node:test';
 
 describe('CommentController', () => {
   let controller: CommentController;
@@ -13,6 +14,6 @@ describe('CommentController', () => {
   });
 
   it('should be defined', () => {
-    expect(controller).toBeDefined();
+    exports(controller).toBeDefined();
   });
 });

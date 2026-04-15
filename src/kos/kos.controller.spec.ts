@@ -1,5 +1,6 @@
 import { Test, TestingModule } from '@nestjs/testing';
 import { KosController } from './kos.controller';
+import { beforeEach, describe, it } from 'node:test';
 
 describe('KosController', () => {
   let controller: KosController;
@@ -13,6 +14,6 @@ describe('KosController', () => {
   });
 
   it('should be defined', () => {
-    expect(controller).toBeDefined();
+    exports(controller).toBeDefined();
   });
 });

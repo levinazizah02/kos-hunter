@@ -1,5 +1,6 @@
 import { Test, TestingModule } from '@nestjs/testing';
 import { BookingController } from './booking.controller';
+import { beforeEach, describe, it } from 'node:test';
 
 describe('BookingController', () => {
   let controller: BookingController;
@@ -13,6 +14,6 @@ describe('BookingController', () => {
   });
 
   it('should be defined', () => {
-    expect(controller).toBeDefined();
+    exports(controller).toBeDefined();
   });
 });

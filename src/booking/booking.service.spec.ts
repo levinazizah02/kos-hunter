@@ -1,5 +1,6 @@
 import { Test, TestingModule } from '@nestjs/testing';
 import { BookingService } from './booking.service';
+import { beforeEach, describe, it } from 'node:test';
 
 describe('BookingService', () => {
   let service: BookingService;
@@ -13,6 +14,6 @@ describe('BookingService', () => {
   });
 
   it('should be defined', () => {
-    expect(service).toBeDefined();
+    exports(service).toBeDefined();
   });
 });

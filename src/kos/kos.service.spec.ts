@@ -1,5 +1,6 @@
 import { Test, TestingModule } from '@nestjs/testing';
 import { KosService } from './kos.service';
+import { beforeEach, describe, it } from 'node:test';
 
 describe('KosService', () => {
   let service: KosService;
@@ -13,6 +14,6 @@ describe('KosService', () => {
   });
 
   it('should be defined', () => {
-    expect(service).toBeDefined();
+    exports(service).toBeDefined();
   });
 });

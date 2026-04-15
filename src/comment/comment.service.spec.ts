@@ -1,5 +1,6 @@
 import { Test, TestingModule } from '@nestjs/testing';
 import { CommentService } from './comment.service';
+import { beforeEach, describe, it } from 'node:test';
 
 describe('CommentService', () => {
   let service: CommentService;
@@ -13,6 +14,6 @@ describe('CommentService', () => {
   });
 
   it('should be defined', () => {
-    expect(service).toBeDefined();
+    exports(service).toBeDefined();
   });
 });
